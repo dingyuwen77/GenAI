@@ -1,0 +1,9 @@
+node_modules/
+frontend/dist/
+.venv/
+/.idea/
+__pycache__/
+*.py[cod]
+.lifesci-*/
+/reports/*
+!/reports/acceptance.html

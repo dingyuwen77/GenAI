@@ -1,0 +1,122 @@
+[
+  {
+    "id": "en-biotech-flywheel",
+    "lang": "en",
+    "preset": 1,
+    "levels": [
+      4,
+      4,
+      4,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "expect": [
+      "Biotech Watchout: Wet-Dry Lab Data Flywheel Broken"
+    ],
+    "governance": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "zh-cxo-isolation",
+    "lang": "zh",
+    "preset": 3,
+    "levels": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3
+    ],
+    "expect": [
+      "CXO 专项高危：多申办方权限隔离底座落后于业务推广"
+    ],
+    "governance": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "en-cxo-isolation",
+    "lang": "en",
+    "preset": 3,
+    "levels": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3
+    ],
+    "expect": [
+      "CXO Critical Risk: Multi-Sponsor Isolation Trails Rollout"
+    ],
+    "governance": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "en-variance-bottleneck",
+    "lang": "en",
+    "preset": 0,
+    "levels": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      3,
+      3,
+      3
+    ],
+    "expect": [
+      "Bottleneck Cap: High Dimensional Variance"
+    ],
+    "governance": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]

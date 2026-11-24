@@ -1,0 +1,110 @@
+[
+  {
+    "id": "exact-20.5",
+    "lang": "zh",
+    "preset": 1,
+    "levels": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      4,
+      4,
+      4
+    ],
+    "governance": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "exact-32.5",
+    "lang": "en",
+    "preset": 1,
+    "levels": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      5,
+      5,
+      5,
+      4,
+      4,
+      5
+    ],
+    "governance": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "exact-44.5",
+    "lang": "zh",
+    "preset": 1,
+    "levels": [
+      1,
+      1,
+      1,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "governance": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "id": "exact-54.5",
+    "lang": "en",
+    "preset": 1,
+    "levels": [
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "governance": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]
